@@ -1,0 +1,34 @@
+START HERE — FRESH ANDROID APK PROJECT
+
+Use this clean project instead of the earlier upload.
+
+IMPORTANT:
+- Do not create a workflow file by hand.
+- Upload the project CONTENTS into the ROOT of a NEW GitHub repository.
+- The hidden folder .github is essential. It contains:
+  .github/workflows/android-apk.yml
+- If your phone's file picker hides folders beginning with a dot, enable
+  "Show hidden files" in your file manager before selecting/uploading.
+- If GitHub's mobile upload page cannot upload the .github folder, tell ChatGPT
+  and use the manual workflow-file method instead.
+
+UPLOAD:
+1. Create a NEW repository named daily-habit-tracker-apk-new.
+2. Extract this ZIP on your phone.
+3. Open the extracted DailyHabitTracker_Fresh_Project folder.
+4. Upload its contents (not the outer folder and not this ZIP) into the repo root.
+5. Ensure .github, app, build.gradle, settings.gradle, gradle.properties,
+   and README.txt are all in the repository root.
+6. Commit the upload to the main branch.
+
+BUILD:
+1. Open the repository's Actions tab (on mobile, it may be under More).
+2. Choose "Build Daily Habit Tracker APK".
+3. Tap "Run workflow" if it did not start automatically.
+4. Wait for a green check mark.
+5. Open the successful run and scroll to Artifacts.
+6. Download "Daily-Habit-Tracker-APK" and extract it.
+7. Install app-debug.apk on your Android phone.
+
+This creates a debug APK for personal testing. It is not a Play Store release.
+No website hosting is required. The app stores tracker entries locally on device.
